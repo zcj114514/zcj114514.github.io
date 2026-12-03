@@ -1,64 +1,29 @@
 ---
-layout: archive
-title: "CV"
+title: "个人简历"
 permalink: /cv/
 author_profile: true
-redirect_from:
-  - /resume
+layout: single
 ---
+## 教育经历
 
-{% include base_path %}
+- 西安邮电大学 · 控制科学与工程 · 硕士研究生
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## 研究兴趣
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+- 多机器人自主系统、协同 SLAM 与主动探索
+- 移动机器人定位、导航和路径规划
+- 多传感器融合与状态估计
+- 机器人运动控制及嵌入式系统
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+## 学习与实践
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+- ROS / ROS 2 机器人系统开发与 Gazebo 仿真
+- EKF 状态估计、AMCL 定位、TEB 局部路径规划
+- 矩阵理论、最优化方法、随机过程与控制理论
+- 两轮自平衡机器人原型设计与开源项目学习
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+## 开源主页
+
+[GitHub · zcj114514](https://github.com/zcj114514)
+
+更多教育经历、科研成果和项目材料将逐步补充。
